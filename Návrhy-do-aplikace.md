@@ -1,0 +1,1 @@
+- důsledně uvádět jenotky u veličin - např. u užívání nejsou
